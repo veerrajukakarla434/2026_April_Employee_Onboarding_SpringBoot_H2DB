@@ -61,5 +61,6 @@ Steps:
 - Use React Hooks, and Forms properly 
 - use helper classes OR util classes to handle/transform DB entities to response objects properly
 - Use Service classes as interfaces to have only action methods and use serviceImpl 's to implements  clearly & Give one by one clearly
+ Give one by one clearly Give with folder structures/project structure One by one First Backend then Frontend
 ```
 
