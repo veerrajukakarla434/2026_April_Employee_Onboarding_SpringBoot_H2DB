@@ -44,3 +44,22 @@ Test via Swagger UI: http://localhost:8080/swagger-ui.html
 
 Try GET /api/v1/employees to see all employees
 Try GET /api/v1/employees/1 to get employee with ID 1
+
+
+```Script
+ AI Script for Culaude Code
+ Project : Employee onboarding application using ReactJS-18, with wizard having 3 component (profile, work history, review submit)
+Use Tech stack: Spring Boot With H2 Database, ReactJS and typescript and Metrical UI (MUI)
+
+Steps: 
+- Develope onboarding application using layered architecture. 
+- Built reusable React components reducing UI development in a better way Prepare & Give one by one clearly and also use Open API for Rest API's
+- Use reusable CSS/MUI components also
+- use best way to handle statemenagement (use UseContext/Context AP)
+- use react patterns where it required in a best way it should be understandable, axios for api calls.
+- use properly  
+- Use React Hooks, and Forms properly 
+- use helper classes OR util classes to handle/transform DB entities to response objects properly
+- Use Service classes as interfaces to have only action methods and use serviceImpl 's to implements  clearly & Give one by one clearly
+```
+
